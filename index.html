@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Hello, World!</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+  
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>sharukan's Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Sticky Navigation -->
+  <header>
+    <nav class="navbar">
+      <a href="#home" class="logo">Sharukan's Portfolio</a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">☰</button>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero reveal">
+    <h1>Hi, I'm <span class="highlight">sharukan</span></h1>
+    <p>Frontend Developer & UI Enthusiast building clean, responsive web experiences.Neat and clean code</p>
+    <a href="#projects" class="btn">View My Work</a>
+  </section>
+
+  <!-- About & Achievements Section -->
+  <section id="about" class="section reveal">
+    <h2>About Me</h2>
+    <p>I specialize in turning ideas into interactive web applications. Focused on performance, accessibility, and clean code.</p>
+    <div class="achievements">
+      <div class="badge">🏆 1st Place – College Hackathon 2026</div>
+      <div class="badge">📜 Certified Web Developer</div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section reveal">
+    <h2>Skills</h2>
+    <div class="skills-grid">
+      <span class="skill-pill">HTML5</span>
+      <span class="skill-pill">CSS3 / Flexbox / Grid</span>
+      <span class="skill-pill">JavaScript (ES6+)</span>
+      <span class="skill-pill">React</span>
+      <span class="skill-pill">Git & GitHub</span>
+    </div>
+  </section>
+
+  <!-- Projects Showcase -->
+  <section id="projects" class="section reveal">
+    <h2>Projects</h2>
+    <div class="project-grid">
+      <article class="project-card">
+        <h3>Task Manager App</h3>
+        <p>A responsive to-do app with local storage persistence and dark mode.</p>
+        <div class="card-links">
+          <a href="https://mytasks.oneapp.dev/" target="_blank">Live Demo</a>
+          <a href="https://github.com/sharukan007?tab=repositories" target="_blank">GitHub</a>
+        </div>
+      </article>
+      <article class="project-card">
+        <h3>Weather Dashboard</h3>
+        <p>Real-time weather forecast interface powered by a public REST API.</p>
+        <div class="card-links">
+          <a href="https://weathercast.oneapp.dev/" target="_blank">Live Demo</a>
+           <a href="https://github.com/sharukan007?tab=repositories" target="_blank">GitHub</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Contact Form -->
+  <section id="contact" class="section reveal">
+    <h2>Contact Me</h2>
+    <form id="contactForm" class="contact-form">
+      <input type="text" id="name" placeholder="Your Name" required />
+      <input type="email" id="email" placeholder="Your Email" required />
+      <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+      <p id="formStatus" class="form-status"></p>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2026 sharukan's portfolio. Built with HTML, CSS & JS.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
